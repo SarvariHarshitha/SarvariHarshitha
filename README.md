@@ -1,6 +1,6 @@
 # Hi, I’m Harshitha 👋
 
-I’m a software engineer at **Dell Technologies**. I build Python microservices and developer tools that automate CI/CD migrations, secrets synchronization, and data transfers.
+I’m a **Software Engineer II** on the **ISG AI Automation team at Dell Technologies**. I build Python services and help develop AI tools that automate security patching.
 
 My recent projects explore what it takes to run language models locally and how they can help developers review code and study AI research.
 
@@ -15,30 +15,41 @@ My recent projects explore what it takes to run language models locally and how 
 | Area | Skills and tools |
 | --- | --- |
 | Languages | Python, TypeScript, JavaScript, Java, SQL |
-| AI engineering | AI agents, retrieval-augmented generation (RAG), LangChain, Hugging Face, OpenAI, Anthropic and Gemini APIs |
+| AI engineering | AI agents, MCP servers, retrieval-augmented generation (RAG), LangChain, Hugging Face, OpenAI, Anthropic and Gemini APIs |
 | ML systems | LLM memory and throughput estimation, quantization, KV cache sizing, convolutional neural networks |
 | Backend | Microservices, REST APIs, Node.js, Fastify, Express, Flask |
 | Frontend | React, Vite, Tailwind CSS, Streamlit, Reflex |
-| Data | PostgreSQL, MongoDB, SQLite, MySQL, vector databases |
-| DevOps | GitHub Actions, Jenkins, Docker, Docker Compose, Kubernetes, Linux, Git |
+| Data and messaging | Apache Kafka, Apache Iceberg, PostgreSQL, MongoDB, SQLite, MySQL, vector databases |
+| DevOps | GitHub Actions, Jenkins, Docker, Docker Compose, Kubernetes, OpenShift, Ansible, Linux, Git |
 | Testing and validation | Vitest, React Testing Library, Zod, Postman |
-| Development tools | VS Code, Microsoft Power Apps |
+| Development tools | Backstage, OpenTelemetry, Grafana, VS Code, Microsoft Power Apps |
 
 ---
 
 ## 💼 Professional Experience
 
-### Software Engineer | Dell Technologies  
-**Feb 2025 – Present**
+### Dell Technologies
 
-- Designed and built **Python-based microservices and automation platforms**
-- Developed solutions for:
-  - Secrets synchronization across systems
-  - CI/CD toolchain migration (Jenkins → GitHub Actions)
-  - Data lakehouse transfers
-  - AI-powered developer automation agents
-- Reduced manual engineering effort by **up to 80%**
-- Improved developer productivity by **25–40%**
+#### Software Engineer II · ISG AI Automation
+**Aug 28, 2026 – Present**
+
+- I’m helping build a bot that lets teams patch vulnerabilities on demand or on a schedule.
+- I’m developing a workflow that uses a language model to turn vulnerability descriptions from CVE records into Ansible templates for patching.
+- I built Python microservices that collect application and infrastructure data, deployed them on OpenShift, and integrated Apache Kafka to share events across services for monitoring.
+
+#### Software Engineer I · CSG TechOps
+**Jul 2025 – Aug 27, 2026**
+
+- Built an AI tool that converted Jenkins pipelines into GitHub Actions workflows and validated the results.
+- Developed MCP servers that connected coding assistants to internal engineering tools.
+- Automated secrets and container image synchronization with Python services on Kubernetes and monitored CI/CD workflows with OpenTelemetry and Grafana.
+
+#### Software Engineer Intern
+**Feb 2025 – Jun 2025**
+
+- Built a Python pipeline that loaded CSV data into an Apache Iceberg lakehouse for KPI reporting.
+
+**Impact across Dell projects** — My automation work reduced manual engineering effort by up to **80%** and improved developer productivity by **25–40%**.
 
 ---
 
