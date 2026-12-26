@@ -1,19 +1,27 @@
-### Hi there 👋
+# Hi, I’m Harshitha 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+It's+Harshitha!;Software+Engineer+at+Dell;Building+AI+Tools+and+Developer+Platforms;Full+Stack+Developer+%7C+ML+Enthusiast)](https://git.io/typing-svg)
+I’m a software engineer at **Dell Technologies**. I build Python microservices and developer tools that automate CI/CD migrations, secrets synchronization, and data transfers.
 
-<img src="https://komarev.com/ghpvc/?username=SarvariHarshitha&label=Views&color=brightgreen&style=flat-square" alt="views on github" />
+My recent projects explore what it takes to run language models locally and how they can help developers review code and study AI research.
 
----
+## Recent projects
 
-## 👩‍💻 About Me
+- **[Will It Run?](https://github.com/SarvariHarshitha/llm-hardware-fit)** estimates whether an open-weight model fits on your hardware. I built a TypeScript engine that models how quantization and context length affect memory use, estimates inference speed, and compares LoRA and QLoRA memory requirements.
+- **[Axiom](https://github.com/SarvariHarshitha/axiom)** turns AI papers into daily coding exercises. I used Fastify and SQLite to serve the exercises and track progress, and React and Pyodide to let readers run Python tests in the browser.
+- **[AI PR Reviewer](https://github.com/SarvariHarshitha/ai-code-review)** is a GitHub Action I built in TypeScript. It gives an LLM the code diff, project guidelines, and scan logs so it can flag issues and suggest tests directly on a pull request.
 
-- 💻 Software Engineer 1 at **Dell Technologies**
-- ⚙️ Building **automation platforms, microservices, and developer productivity tools**
-- 🤖 Interested in **AI engineering, developer agents, and ML systems**
-- 🌱 Always learning **distributed systems, AI applications, and cloud technologies**
-- 🧠 Strong interest in **problem solving & system design**
-- 💬 Ask me about **Java, Python, Web Development, DevOps, or Machine Learning**
+## Technical skills
+
+| Area | Skills and tools |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, Java, SQL |
+| AI engineering | AI agents, retrieval-augmented generation (RAG), LangChain, Hugging Face, OpenAI, Anthropic and Gemini APIs |
+| ML systems | LLM memory and throughput estimation, quantization, KV cache sizing, convolutional neural networks |
+| Backend | Microservices, REST APIs, Node.js, Fastify, Express, Flask |
+| Frontend | React, Vite, Tailwind CSS, Streamlit, Reflex |
+| Data | PostgreSQL, MongoDB, SQLite, MySQL, vector databases |
+| DevOps | GitHub Actions, Jenkins, Docker, Docker Compose, Kubernetes, Linux, Git |
+| Testing and validation | Vitest, React Testing Library, Zod, Postman |
 
 ---
 
@@ -64,7 +72,7 @@
 
 ---
 
-# 👨‍💻 Competitive Coding Profile
+## 👨‍💻 Competitive Coding Profiles
 
 <table>
 <tr>
@@ -85,76 +93,6 @@
 </td>
 </tr>
 </table>
-
----
-
-# 🛠️ Tech Stack
-
-## Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
-
----
-
-## AI / LLM Engineering
-
-<p>
-<img src="https://img.shields.io/badge/LangChain-121D33?style=for-the-badge&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FCC624?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vector%20Databases-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG%20Systems-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-2C2D72?style=for-the-badge"/>
-</p>
-
----
-
-## Web & Backend Development
-
-<p>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-</p>
-
----
-
-## DevOps & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-<img src="https://img.shields.io/badge/CI/CD-FF6C37?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-</p>
-
----
-
-## Databases
-
-<p>
-<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vector_DB-121D33?style=for-the-badge"/>
-</p>
-
----
-
-## Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/PowerApps-742774?style=for-the-badge&logo=microsoftpowerapps&logoColor=white"/>
-<img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
 
 ---
 
