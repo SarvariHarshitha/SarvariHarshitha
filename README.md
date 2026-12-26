@@ -22,6 +22,7 @@ My recent projects explore what it takes to run language models locally and how 
 | Data | PostgreSQL, MongoDB, SQLite, MySQL, vector databases |
 | DevOps | GitHub Actions, Jenkins, Docker, Docker Compose, Kubernetes, Linux, Git |
 | Testing and validation | Vitest, React Testing Library, Zod, Postman |
+| Development tools | VS Code, Microsoft Power Apps |
 
 ---
 
@@ -97,3 +98,5 @@ My recent projects explore what it takes to run language models locally and how 
 ---
 
 ⭐ Always open to collaborating on **AI tools, developer platforms, and impactful software projects**
+
+<img src="https://komarev.com/ghpvc/?username=SarvariHarshitha&label=Views&color=brightgreen&style=flat-square" alt="views on github" />
